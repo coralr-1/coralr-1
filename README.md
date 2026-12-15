@@ -17,6 +17,18 @@
 
 ---
 
+<a href="https://github.com/weyoung-open-lab/Nivra"><img align="left" src="https://raw.githubusercontent.com/weyoung-open-lab/Nivra/v1.1.0/assets/nivra.png" width="64" height="64" alt="Nivra"/></a>
+
+### [Nivra](https://github.com/weyoung-open-lab/Nivra) · Offline AI workspace
+
+I built Nivra with [We Young Open Lab](https://github.com/weyoung-open-lab) for offline work. Once the models are installed, you can read files, write code and generate images or short videos without a connection.
+
+On five Python tasks, **9B passed 43 of 44 cases**, 4B passed 34, and 2B passed 9. **4B was fastest** at a median of 42.8 seconds per task. All three Windows models scored 0/30 on AIME 2024 in default mode. The report includes code, sample videos, failure cases and historical GPT-4o results.
+
+**[Benchmarks & samples](https://github.com/weyoung-open-lab/Nivra#benchmarks)** · [Windows 1.1](https://github.com/weyoung-open-lab/Nivra/releases/tag/v1.1.0) · [macOS 1.0](https://github.com/weyoung-open-lab/Nivra/releases/tag/v1.0.0) · [Offline report](https://github.com/weyoung-open-lab/Nivra/releases/download/v1.1.0/Nivra-1.1.0-Benchmarks.html)
+
+---
+
 ### 🧑‍🔬 About Me
 
 ```python
