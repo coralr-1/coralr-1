@@ -23,9 +23,9 @@
 
 I built Nivra with [We Young Open Lab](https://github.com/weyoung-open-lab) for offline work. Once the models are installed, you can read files, write code and generate images or short videos without a connection.
 
-On five Python tasks, **9B passed 43 of 44 cases**, 4B passed 34, and 2B passed 9. **4B was fastest** at a median of 42.8 seconds per task. All three Windows models scored 0/30 on AIME 2024 in default mode. The report includes code, sample videos, failure cases and historical GPT-4o results.
+On five Python tasks, **9B passed 43 of 44 cases**, 4B passed 34, and 2B passed 9. **4B was fastest** at a median of 42.8 seconds per task. All three Windows models scored 0/30 on AIME 2024 in default mode. OpenAI [reported 13.1% for GPT-4o (2024-11-20)](https://openai.com/index/gpt-4-1/) under different conditions. We have no GPT-4o run on the five Python tasks or the same hardware. The report also links historical comparisons with Claude 3 Opus and Gemini 1.5 Pro.
 
-**[Benchmarks & samples](https://github.com/weyoung-open-lab/Nivra#benchmarks)** · [Windows 1.1](https://github.com/weyoung-open-lab/Nivra/releases/tag/v1.1.0) · [macOS 1.0](https://github.com/weyoung-open-lab/Nivra/releases/tag/v1.0.0) · [Offline report](https://github.com/weyoung-open-lab/Nivra/releases/download/v1.1.0/Nivra-1.1.0-Benchmarks.html)
+**[Benchmarks & samples](https://github.com/weyoung-open-lab/Nivra#benchmarks)** · [Windows 1.1](https://github.com/weyoung-open-lab/Nivra/releases/tag/v1.1.0) · [macOS 1.0](https://github.com/weyoung-open-lab/Nivra/releases/tag/v1.0.0) · [Offline report](https://github.com/weyoung-open-lab/Nivra/releases/download/v1.1.0/Nivra-1.1.0-GPT-4o-Report.html)
 
 ---
 
