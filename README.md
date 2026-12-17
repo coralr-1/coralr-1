@@ -17,15 +17,20 @@
 
 ---
 
-<a href="https://github.com/weyoung-open-lab/Nivra"><img align="left" src="https://raw.githubusercontent.com/weyoung-open-lab/Nivra/v1.1.0/assets/nivra.png" width="64" height="64" alt="Nivra"/></a>
+<a href="https://github.com/weyoung-open-lab/Nivra"><img align="left" src="https://raw.githubusercontent.com/weyoung-open-lab/Nivra/model-v1.0.0/assets/nivra.png" width="52" height="52" alt="Nivra"></a>
 
-### [Nivra](https://github.com/weyoung-open-lab/Nivra) · Offline AI workspace
+### [Nivra](https://github.com/weyoung-open-lab/Nivra) · Free, open-source offline AI
 
-I built Nivra with [We Young Open Lab](https://github.com/weyoung-open-lab) for offline work. Once the models are installed, you can read files, write code and generate images or short videos without a connection.
+I built Nivra with [We Young Open Lab](https://github.com/weyoung-open-lab). It reads documents and images, writes code, and creates images and 5–10 second videos offline on Windows and macOS.
 
-On five Python tasks, **9B passed 43 of 44 cases**, 4B passed 34, and 2B passed 9. **4B was fastest** at a median of 42.8 seconds per task. All three Windows models scored 0/30 on AIME 2024 in default mode. OpenAI [reported 13.1% for GPT-4o (2024-11-20)](https://openai.com/index/gpt-4-1/) under different conditions. We have no GPT-4o run on the five Python tasks or the same hardware. The report also links historical comparisons with Claude 3 Opus and Gemini 1.5 Pro.
+| Benchmark | Nivra 9B · 16 GB Mac | GPT-4o · Nov 2024 |
+| --- | --- | --- |
+| HumanEval | 88.4% first try → **95.1%** verified | [90.2%](https://github.com/openai/simple-evals/blob/652c89d0ca9df547706735883097e9537d40dc47/README.md#benchmark-results) |
+| AIME 2024 | **30.0%** · prototype | [13.1%](https://openai.com/index/gpt-4-1/) |
 
-**[Benchmarks & samples](https://github.com/weyoung-open-lab/Nivra#benchmarks)** · [Windows 1.1](https://github.com/weyoung-open-lab/Nivra/releases/tag/v1.1.0) · [macOS 1.0](https://github.com/weyoung-open-lab/Nivra/releases/tag/v1.0.0) · [Offline report](https://github.com/weyoung-open-lab/Nivra/releases/download/v1.1.0/Nivra-1.1.0-GPT-4o-Report.html)
+Mac research builds used code execution or extended reasoning. GPT-4o scores are historical, from separate tests. [Public Windows 9B](https://github.com/weyoung-open-lab/Nivra#windows-11) passed 43/44 coding cases and scored 0/30 on AIME by default.
+
+**[Download](https://github.com/weyoung-open-lab/Nivra/releases/tag/model-v1.0.0)** · [Source](https://github.com/weyoung-open-lab/Nivra) · [Benchmarks](https://github.com/weyoung-open-lab/Nivra#benchmarks) · [Gallery](https://github.com/weyoung-open-lab/Nivra#samples)
 
 ---
 
